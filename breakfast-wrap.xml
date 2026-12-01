@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:59:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:54:15 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Breakfast Wrap: How far have house prices actually dropped?</title>
+      <description>&lt;p&gt;New data has recorded the largest and fastest fall in house prices in 40 years&lt;/p&gt;&lt;p&gt;We'll dive into the latest figures from Cotality and hear from the federal government.&lt;/p&gt;&lt;p&gt;Then One Nation finally picks up a seat in Victoria a relief for the party after an incredibly strong state election performance. &lt;/p&gt;&lt;p&gt;And former Philippines President Rodrigo Duterte faces charges in the International Criminal Court.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336076</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336076</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qu/Z/q3.mp3" length="33895537" type="audio/mpeg"/>
+      <itunes:duration>0:23:32</itunes:duration>
+    </item>
     <item>
       <title>Breakfast Wrap: Are the Greens ready for opposition in Victoria?</title>
       <description>&lt;p&gt;Labor is out in Victoria, the Coalition is in and One Nation is nipping at their heels, with the second highest primary vote, but not a lot of seats to show for it.&lt;/p&gt;&lt;p&gt;And the Greens could end up the state's opposition party. &lt;/p&gt;&lt;p&gt;Greens leader Ellen Sandell speaks to Breakfast, as does former Victorian Liberal Premier Jeff Kennet, and former federal Labor Opposition Leader Bill Shorten.&lt;/p&gt;</description>
@@ -237,15 +246,6 @@
       <pubDate>Tue, 27 Oct 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/pq/Z/vg.mp3" length="35341871" type="audio/mpeg"/>
       <itunes:duration>0:24:32</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Parliament in solidarity with Helen Haines</title>
-      <description>&lt;p&gt;Federal parliament will sit today for the first time since independent MP Dr. Helen Haines was attacked outside her electorate office.&lt;/p&gt;&lt;p&gt;Parliamentary business will be suspended, with the prime minister to move a motion expressing support for Ms Haines and her family.&lt;/p&gt;&lt;p&gt;She remains in hospital in a serious but stable condition.&lt;/p&gt;&lt;p&gt;Then - Brazilians have been voting in a hugely consequential election that could take the country down two very different paths. We cross to Sao Paulo as polls close. &lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269300</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269300</guid>
-      <pubDate>Mon, 26 Oct 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/pp/Z/ot.mp3" length="35410415" type="audio/mpeg"/>
-      <itunes:duration>0:24:35</itunes:duration>
     </item>
   </channel>
 </rss>
