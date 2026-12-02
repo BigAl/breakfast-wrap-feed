@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:54:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:24:53 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Breakfast Wrap: Defining terrorism</title>
+      <description>&lt;p&gt;The nature of terrorism is changing - and the way it's defined must change too.&lt;/p&gt;&lt;p&gt;That's the view of Jake Blight - the federal government-appointed Independent National Security Monitor.&lt;/p&gt;&lt;p&gt;We hear from him, and the Attorney General Michelle Rowland. &lt;/p&gt;&lt;p&gt;Then, the Reserve Bank Governor responds to Australia's housing market downturn in a conversation with Carrington Clarke.&lt;/p&gt;&lt;p&gt;The NSW Opposition leader responds to the Victorian state election wipe-out of the Labor party and the ascension of the Liberals ahead of her own contest in March. &lt;/p&gt;&lt;p&gt;And North Korean leader Kim Jong Un is in Beijing for a meeting with his Chinese counterpart Xi Jinping, in what's been seen as a sign of deepening relations between the two countries.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336068</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336068</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qv/Z/qn.mp3" length="35416753" type="audio/mpeg"/>
+      <itunes:duration>0:24:35</itunes:duration>
+    </item>
     <item>
       <title>Breakfast Wrap: How far have house prices actually dropped?</title>
       <description>&lt;p&gt;New data has recorded the largest and fastest fall in house prices in 40 years&lt;/p&gt;&lt;p&gt;We'll dive into the latest figures from Cotality and hear from the federal government.&lt;/p&gt;&lt;p&gt;Then One Nation finally picks up a seat in Victoria a relief for the party after an incredibly strong state election performance. &lt;/p&gt;&lt;p&gt;And former Philippines President Rodrigo Duterte faces charges in the International Criminal Court.&lt;/p&gt;</description>
@@ -237,15 +246,6 @@
       <pubDate>Wed, 28 Oct 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/ps/Z/3b.mp3" length="34610351" type="audio/mpeg"/>
       <itunes:duration>0:24:02</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: How Brazil's Lula won from behind</title>
-      <description>&lt;p&gt;The left-wing incumbent President Luiz Inácio Lula da Silva has come from behind to win the Brazilian election in extraordinary fashion. &lt;/p&gt;&lt;p&gt;But the right wing challenger, son of the former president Flavio Bolsonaro hasn't yet conceded defeat. &lt;/p&gt;&lt;p&gt;So what on earth is happening in Brazil?&lt;/p&gt;&lt;p&gt;Then some Labor politicians are trialling the use of an AI tool to identify and hide abusive and threatening comments on social media. We hear from the Minister for Women who's used the tool herself. &lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269302</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269302</guid>
-      <pubDate>Tue, 27 Oct 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/pq/Z/vg.mp3" length="35341871" type="audio/mpeg"/>
-      <itunes:duration>0:24:32</itunes:duration>
     </item>
   </channel>
 </rss>
