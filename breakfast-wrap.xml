@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:49:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:05:31 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Breakfast Wrap: The man China allegedly spied on</title>
+      <description>&lt;p&gt;The ABC understands the pro-democracy activist - allegedly targeted by a man accused of spying for China - is former Hong Kong politician Ted Hui.&lt;/p&gt;&lt;p&gt;Today as the accused spy Shen Yixin faces court, Ted Hui shares his experience with Radio National Breakfast.&lt;/p&gt;&lt;p&gt;Yesterday, the AFP arrested Mr Yixin, charging him with one count of intentional foreign interference and one count of knowingly supporting a foreign intelligence agency.&lt;/p&gt;&lt;p&gt;The 40-year-old has been accused of acting on behalf of China's top intelligence agency and hiring a private detective to spy on a Hong Kong democracy activist.&lt;/p&gt;&lt;p&gt;-----&lt;/p&gt;&lt;p&gt;Then, Woolworths and Australia Post have reported major hacking incidents this week, exposing the personal data of millions of Australians.&lt;/p&gt;&lt;p&gt;-----&lt;/p&gt;&lt;p&gt;And a national inquiry into racism, hate and violence directed at First Nations people has made 34 recommendations to the government, including funding to develop a national truth-telling process.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265390</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265390</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/r8/Z/4k.mp3" length="35106295" type="audio/mpeg"/>
+      <itunes:duration>0:24:22</itunes:duration>
+    </item>
     <item>
       <title>Breakfast Wrap: Deaths in custody spike to highest on record</title>
       <description>&lt;p&gt;The number of deaths in custody in Australia has risen by 30% - the highest level since national monitoring began in 1979.&lt;/p&gt;&lt;p&gt;That's according to a new report from the Australian Institute of Criminology - released last night.&lt;/p&gt;&lt;p&gt;147 people died in prison or police custody last financial year - including 39 Aboriginal and Torres Strait Islander people.&lt;/p&gt;&lt;p&gt;Then, we'll preview the government's mid-year budget update with minister Anne Aly.&lt;/p&gt;&lt;p&gt;And as temperatures soar around the country, we'll head to Australias hottest town - Marble Bar. &lt;/p&gt;</description>
@@ -237,15 +246,6 @@
       <pubDate>Wed, 04 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q3/Z/be.mp3" length="34291823" type="audio/mpeg"/>
       <itunes:duration>0:23:48</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Why is a Democrat endorsing a Republican in Michigan?</title>
-      <description>&lt;p&gt;In Michigan, a shock last-minute endorsement may have tightened the midterm race. &lt;/p&gt;&lt;p&gt;Sitting Democrat congresswoman Haley Stevens has publicly backing Republican candidate Mike Rogers over her party's own nominee, Abdul El-Sayed.&lt;/p&gt;&lt;p&gt;We also turn to the race in Texas, where a Democrat is threatening the Republican's hold on the state. &lt;/p&gt;&lt;p&gt;Then over in the Carribean, Prime minister Anthony Albanese is going to raise Australia's recent changes to visa rules for backpackers with the British Prime Minister. &lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269472</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269472</guid>
-      <pubDate>Tue, 03 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q2/Z/55.mp3" length="35347055" type="audio/mpeg"/>
-      <itunes:duration>0:24:32</itunes:duration>
     </item>
   </channel>
 </rss>
