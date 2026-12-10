@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:05:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:17:56 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Breakfast Wrap: Why Aussie companies are getting hacked</title>
+      <description>&lt;p&gt;Investigations are continuing into the source and extent of wide-scale cyber incidents targeting both Australia Post and Woolworths, which have seen the data of millions of Australians exposed.&lt;/p&gt;&lt;p&gt;Meanwhile, NAB says its online banking services are &quot;being progressively restored&quot; after a cyber attack disrupted customer access yesterday afternoon.&lt;/p&gt;&lt;p&gt;We hear from the Home Affairs and Cyber Security Minister about why Australian companies seem to be so vulnerable. &lt;/p&gt;&lt;p&gt;Then its been a year since Australia brought in its social media ban for under 16s. &lt;/p&gt;&lt;p&gt;We'll hear from the British MP who's helped bring in Australian style laws in her own country. &lt;/p&gt;&lt;p&gt;And we'll have a tough conversation with federal minister Tanya Plibersek about a worrying trend in sex, that is leaving a lot of young people feeling unsafe. &lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265402</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265402</guid>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/r9/Z/a7.mp3" length="35374129" type="audio/mpeg"/>
+      <itunes:duration>0:24:33</itunes:duration>
+    </item>
     <item>
       <title>Breakfast Wrap: The man China allegedly spied on</title>
       <description>&lt;p&gt;The ABC understands the pro-democracy activist - allegedly targeted by a man accused of spying for China - is former Hong Kong politician Ted Hui.&lt;/p&gt;&lt;p&gt;Today as the accused spy Shen Yixin faces court, Ted Hui shares his experience with Radio National Breakfast.&lt;/p&gt;&lt;p&gt;Yesterday, the AFP arrested Mr Yixin, charging him with one count of intentional foreign interference and one count of knowingly supporting a foreign intelligence agency.&lt;/p&gt;&lt;p&gt;The 40-year-old has been accused of acting on behalf of China's top intelligence agency and hiring a private detective to spy on a Hong Kong democracy activist.&lt;/p&gt;&lt;p&gt;-----&lt;/p&gt;&lt;p&gt;Then, Woolworths and Australia Post have reported major hacking incidents this week, exposing the personal data of millions of Australians.&lt;/p&gt;&lt;p&gt;-----&lt;/p&gt;&lt;p&gt;And a national inquiry into racism, hate and violence directed at First Nations people has made 34 recommendations to the government, including funding to develop a national truth-telling process.&lt;/p&gt;</description>
@@ -237,15 +246,6 @@
       <pubDate>Thu, 05 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q4/Z/l1.mp3" length="35143727" type="audio/mpeg"/>
       <itunes:duration>0:24:24</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: The 5th rate rise this year</title>
-      <description>&lt;p&gt;The Reserve Bank has hiked interest rates for a fifth time this year, taking the rate to an 18-year high.&lt;/p&gt;&lt;p&gt;The RBA has updated its economic forecasts - revealing it doesn't expect inflation to return to its target band of 2-3% until late next year.&lt;/p&gt;&lt;p&gt;We hear from the Finance Minister and the Shadow Treasurer. &lt;/p&gt;&lt;p&gt;Then we cross to the US as voters have their say in the mid-term elections. &lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269570</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107269570</guid>
-      <pubDate>Wed, 04 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q3/Z/be.mp3" length="34291823" type="audio/mpeg"/>
-      <itunes:duration>0:23:48</itunes:duration>
     </item>
   </channel>
 </rss>
