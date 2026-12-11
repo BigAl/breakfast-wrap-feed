@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:17:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:54:43 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Breakfast Wrap: 2026 in Sound</title>
+      <description>&lt;p&gt;Coverage and analysis of national and international events.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265418</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265418</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/ra/Z/em.mp3" length="35154671" type="audio/mpeg"/>
+      <itunes:duration>0:24:24</itunes:duration>
+    </item>
     <item>
       <title>Breakfast Wrap: Why Aussie companies are getting hacked</title>
       <description>&lt;p&gt;Investigations are continuing into the source and extent of wide-scale cyber incidents targeting both Australia Post and Woolworths, which have seen the data of millions of Australians exposed.&lt;/p&gt;&lt;p&gt;Meanwhile, NAB says its online banking services are &quot;being progressively restored&quot; after a cyber attack disrupted customer access yesterday afternoon.&lt;/p&gt;&lt;p&gt;We hear from the Home Affairs and Cyber Security Minister about why Australian companies seem to be so vulnerable. &lt;/p&gt;&lt;p&gt;Then its been a year since Australia brought in its social media ban for under 16s. &lt;/p&gt;&lt;p&gt;We'll hear from the British MP who's helped bring in Australian style laws in her own country. &lt;/p&gt;&lt;p&gt;And we'll have a tough conversation with federal minister Tanya Plibersek about a worrying trend in sex, that is leaving a lot of young people feeling unsafe. &lt;/p&gt;</description>
@@ -237,15 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q5/Z/uf.mp3" length="35322287" type="audio/mpeg"/>
       <itunes:duration>0:24:31</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Blue-nami sweeps US mid-terms</title>
-      <description>&lt;p&gt;The Democrats have seized control of both the Senate and the House of Representatives following the midterm elections.&lt;/p&gt;&lt;p&gt;We're gonna wrap the big races, hear from a pollster, a former Australian Ambassador to the US, and a Congressman-elect, who flipped a Republican seat blue - completely out out of the blue.&lt;/p&gt;&lt;p&gt;We'll also look at how Republicans are assessing the loss, with the President now admitting the war with Iran may have had something to do with it.&lt;/p&gt;&lt;p&gt;And there's a telling market reaction too that is worth looking at with Carrington Clarke.&lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107284234</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107284234</guid>
-      <pubDate>Thu, 05 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q4/Z/l1.mp3" length="35143727" type="audio/mpeg"/>
-      <itunes:duration>0:24:24</itunes:duration>
     </item>
   </channel>
 </rss>
