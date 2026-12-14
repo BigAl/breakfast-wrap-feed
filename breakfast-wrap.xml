@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:54:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:53:06 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -237,15 +237,6 @@
       <pubDate>Mon, 09 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q8/Z/a7.mp3" length="35339569" type="audio/mpeg"/>
       <itunes:duration>0:24:32</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: David Jones suppliers scrambling</title>
-      <description>&lt;p&gt;&quot;They're a pain in the arse to work with,&quot; says one David Jones supplier who's grappling with the department store's announcement its going into voluntary administration.&lt;/p&gt;&lt;p&gt;Renniks Group boss Michael Pitt says he doesn't expect David Jones to pay the $16,000 it owes his company, nor cover the $40,000 worth of merchandise and packaging he has sitting in his warehouse. &lt;/p&gt;&lt;p&gt;We also hear from the union representing retail workers as it plans to up activity to protect staff. &lt;/p&gt;&lt;p&gt;Then Democrats want to roll back the Trump administrations tariffs, so what impact could the midterms have on gobal trade?&lt;/p&gt;&lt;p&gt;And we'll cross the pond as New Zealand heads to the polls this weekend.&lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107284254</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107284254</guid>
-      <pubDate>Fri, 06 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q5/Z/uf.mp3" length="35322287" type="audio/mpeg"/>
-      <itunes:duration>0:24:31</itunes:duration>
     </item>
   </channel>
 </rss>
