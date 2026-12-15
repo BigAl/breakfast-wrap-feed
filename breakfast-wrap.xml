@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:53:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:26:27 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -227,15 +227,6 @@
       <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107294884</guid>
       <pubDate>Tue, 10 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q9/Z/ev.mp3" length="35338993" type="audio/mpeg"/>
-      <itunes:duration>0:24:32</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Was Nvidia's CEO targetted by a Chinese spy?</title>
-      <description>&lt;p&gt;Technology giant Nvidia says it will investigate a report CEO Jensen Huang was the target of a foreign intelligence effort.&lt;/p&gt;&lt;p&gt;Mr Huang has admitted to staff he had a romantic relationship with a suspected Chinese spy.&lt;/p&gt;&lt;p&gt;Carrington Clarke breaks down a story rocking the tech sector.&lt;/p&gt;&lt;p&gt;Then, the government backs down over its plans to sell key defence sites, now allowing four to remain in public hands.&lt;/p&gt;&lt;p&gt;And New Zealanders have had their say over who should lead the country, but it's going to take some time to figure out exactly what they said.&lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107290552</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107290552</guid>
-      <pubDate>Mon, 09 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/q8/Z/a7.mp3" length="35339569" type="audio/mpeg"/>
       <itunes:duration>0:24:32</itunes:duration>
     </item>
   </channel>
