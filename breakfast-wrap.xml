@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:21:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:34:55 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Summer Breakfast Wrap: National Cabinet tackles cyber crisis</title>
+      <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336138</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336138</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/rj/Z/q4.mp3" length="31818487" type="audio/mpeg"/>
+      <itunes:duration>0:22:05</itunes:duration>
+    </item>
     <item>
       <title>Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report</title>
       <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
@@ -201,15 +210,6 @@
       <pubDate>Wed, 18 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qh/Z/hs.mp3" length="35323441" type="audio/mpeg"/>
       <itunes:duration>0:24:31</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: David McBride's first interview out of prison</title>
-      <description>&lt;p&gt;In an exclusive, David McBride speaks to Radio National Breakfast in his first interview since being freed from prison in August. &lt;/p&gt;&lt;p&gt;---&lt;/p&gt;&lt;p&gt;In 2024, former army lawyer David McBride was sent to prison for taking classified defence documents and passing them on to journalists.&lt;/p&gt;&lt;p&gt;Those documents became the basis of 'The Afghan Files' - a series of ABC reports that offered an unprecedented insight into the conduct of Australia's special forces - including allegations of war crimes.&lt;/p&gt;&lt;p&gt;David McBride was released on parole in August this year and tonight, a group of former intelligence officers will honour him with the Sam Adams Award for Integrity in Intelligence.&lt;/p&gt;&lt;p&gt;---&lt;/p&gt;&lt;p&gt;Then, we cover the biggest entertainment news in the world - the casting of the next James Bond.&lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107320194</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107320194</guid>
-      <pubDate>Tue, 17 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qg/Z/f3.mp3" length="34624177" type="audio/mpeg"/>
-      <itunes:duration>0:24:02</itunes:duration>
     </item>
   </channel>
 </rss>
