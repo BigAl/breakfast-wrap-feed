@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:34:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:50:31 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Summer Breakfast Wrap: Why the UN is struggling to pick a new leader</title>
+      <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336120</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336120</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/rk/Z/pl.mp3" length="35313079" type="audio/mpeg"/>
+      <itunes:duration>0:24:31</itunes:duration>
+    </item>
     <item>
       <title>Summer Breakfast Wrap: National Cabinet tackles cyber crisis</title>
       <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
@@ -200,15 +209,6 @@
       <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107331062</guid>
       <pubDate>Thu, 19 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qi/Z/uf.mp3" length="35325754" type="audio/mpeg"/>
-      <itunes:duration>0:24:31</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Australia sanctions godmother of Israeli settler movement</title>
-      <description>&lt;p&gt;The Federal Government has sanctioned one of the most high profile and controversial Israeli settler advocates.&lt;/p&gt;&lt;p&gt;Daniella Weiss is widely seen as the godmother of the Israeli settler movement, spending years promoting the expansion of settlements across the West Bank.&lt;/p&gt;&lt;p&gt;We hear from Foreign Minister Penny Wong. &lt;/p&gt;&lt;p&gt;Then, farming, tourism and hospitality groups have welcomed the federal government's back down on plans to slash the number of working holiday visas, following a regional backlash.&lt;/p&gt;&lt;p&gt;And today, NASA's Voyager-1 will reach an historic distance of one full light-day away from Earth.&lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107326140</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107326140</guid>
-      <pubDate>Wed, 18 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qh/Z/hs.mp3" length="35323441" type="audio/mpeg"/>
       <itunes:duration>0:24:31</itunes:duration>
     </item>
   </channel>
