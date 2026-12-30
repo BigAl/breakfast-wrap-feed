@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:57:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:03:06 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Summer Breakfast Wrap: UN Security Council meets in wake of US strike on Cuba</title>
+      <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336094</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336094</guid>
+      <pubDate>Wed, 30 Dec 2026 10:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/ro/Z/qc.mp3" length="33107577" type="audio/mpeg"/>
+      <itunes:duration>0:22:59</itunes:duration>
+    </item>
     <item>
       <title>Summer Breakfast Wrap: Trump administration strikes Cuba</title>
       <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
@@ -201,15 +210,6 @@
       <pubDate>Thu, 26 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qq/Z/3o.mp3" length="34108081" type="audio/mpeg"/>
       <itunes:duration>0:23:41</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Has AI ended maths as we know it?</title>
-      <description>&lt;p&gt;Are Mathematicians losing the race to solve some of the world's most complex maths problems?&lt;/p&gt;&lt;p&gt;That's the question researchers have been left asking with the rise of artificial intelligence.&lt;/p&gt;&lt;p&gt;The so-called Riemann hypothesis, was reportedly solved by Anthropic researcher Levent Alpöge at the weekend, just two months after OpenAI claimed to have solved the Navier-Stokes problem.&lt;/p&gt;&lt;p&gt;These are two of the 7 Millennium Prize Maths Problems, selected for their complexity by the Clay Maths Institute, which offers one million dollars for each verified solution.&lt;/p&gt;&lt;p&gt;Neither claim has been fully verified yet.&lt;/p&gt;&lt;p&gt;We hear from a mathematician and author who's written in depth on this.&lt;/p&gt;&lt;p&gt;Then. Labor has secured support for laws requiring social media companies to do more to protect Australians online. Government Minister Anika Wells and Shadow Minister Andrew Hastie front up to Radio National Breakfast. &lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336080</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336080</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qo/Z/sg.mp3" length="35381617" type="audio/mpeg"/>
-      <itunes:duration>0:24:34</itunes:duration>
     </item>
   </channel>
 </rss>
