@@ -5,7 +5,7 @@
     <description>Filtered feed containing only Breakfast Wrap episodes from Radio National Breakfast</description>
     <link>https://www.abc.net.au/listen/programs/radionational-breakfast/</link>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:03:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:38:15 GMT</lastBuildDate>
     <atom:link href="https://bigal.github.io/breakfast-wrap-feed/breakfast-wrap.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com" rel="hub"/>
     <podcast:guid>f95d7b89-e1ee-554c-be7f-f126f0b92dae</podcast:guid>
@@ -22,6 +22,15 @@
       <itunes:name>ABC Radio National</itunes:name>
       <itunes:email>podcasts@abc.net.au</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Summer Breakfast Wrap: Australia and the world welcomes 2027</title>
+      <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
+      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336072</link>
+      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336072</guid>
+      <pubDate>Fri, 01 Jan 2027 10:00:00 +1100</pubDate>
+      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/rq/Z/cg.mp3" length="37319863" type="audio/mpeg"/>
+      <itunes:duration>0:25:54</itunes:duration>
+    </item>
     <item>
       <title>Summer Breakfast Wrap: Google's Gemini hack has analysts worried</title>
       <description>&lt;p&gt;Agenda-setting news coverage, breaking news and stories impacting the lives of all Australians.&lt;/p&gt;</description>
@@ -210,15 +219,6 @@
       <pubDate>Fri, 27 Nov 2026 10:00:00 +1100</pubDate>
       <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qr/Z/ch.mp3" length="35344753" type="audio/mpeg"/>
       <itunes:duration>0:24:32</itunes:duration>
-    </item>
-    <item>
-      <title>Breakfast Wrap: Defecting to One Nation</title>
-      <description>&lt;p&gt;South Australian Liberal senator Leah Blyth has defected to One Nation, becoming the party's first South Australian senator.&lt;/p&gt;&lt;p&gt;Her recruitment comes almost a year after former Nationals leader Barnaby Joyce defected to the party. &lt;/p&gt;&lt;p&gt;Mr Joyce shares his reaction on Breakfast, as does the current Nationals leader Matt Canavan. &lt;/p&gt;</description>
-      <link>https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336078</link>
-      <guid isPermaLink="false">https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336078</guid>
-      <pubDate>Thu, 26 Nov 2026 10:00:00 +1100</pubDate>
-      <enclosure url="https://mediacore-live-production.akamaized.net/audio/02/qq/Z/3o.mp3" length="34108081" type="audio/mpeg"/>
-      <itunes:duration>0:23:41</itunes:duration>
     </item>
   </channel>
 </rss>
